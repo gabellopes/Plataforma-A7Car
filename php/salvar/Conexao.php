@@ -6,7 +6,7 @@ try {
     $sql = new mysqli(
         'srv806.hstgr.io',
         'u766176731_if0_42899475',
-        'Ak47dogabrriel!',
+        '4GX7Lzfbbgs2uXU',
         'u766176731_consecionaria',
         3306
     );
