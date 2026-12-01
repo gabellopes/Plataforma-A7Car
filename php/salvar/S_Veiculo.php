@@ -28,6 +28,15 @@ $Combustivel  = trim($_POST['Combustivel'] ?? '');
 $Descricao = trim($_POST['Descricao'] ?? '');
 $Data = date('Y-m-d');
 
+$Preco = str_replace(['R$', ' ', '.'], '', $Preco);
+
+$Preco = str_replace(',', '.', $Preco);
+
+$Preco = (float) $Preco;
+
+$Quilometragem = str_replace(['km', ' ', '.'], '', $Quilometragem);
+$Quilometragem = (int) $Quilometragem;
+
 if (
     empty($Marca) || empty($Modelo) || empty($Ano) || empty($Preco) ||
     empty($Cor) || empty($Combustivel) || empty($Descricao) ||

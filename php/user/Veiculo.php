@@ -135,7 +135,7 @@ require_once "../salvar/Conexao.php";
                 <div><img src="../../img/catalogo/calendario.png"
                         alt="📅"><span><?php echo htmlspecialchars($row['ano_car'], ENT_QUOTES, 'UTF-8'); ?></span></div>
                 <div><img src="../../img/catalogo/velocimetro.png"
-                        alt="📅"><span><?php echo htmlspecialchars($row['quilometragem_car'], ENT_QUOTES, 'UTF-8'); ?></span>
+                        alt="📅"><span><?php echo htmlspecialchars(number_format((int) $row['quilometragem_car'], 0, ',', '.'), ENT_QUOTES, 'UTF-8'). " km"; ?></span>
                 </div>
                 <div><img src="../../img/catalogo/gasolina.png"
                         alt="📅"><span><?php echo htmlspecialchars($row['combustivel_car'], ENT_QUOTES, 'UTF-8'); ?></span>

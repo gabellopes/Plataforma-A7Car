@@ -110,7 +110,7 @@ document.addEventListener('click', (e) => {
 
     const veiculoId = botaoAtual.getAttribute('data-id');
 
-    fetch('/Plataforma-A7Car/php/salvar/S_favorito.php', {
+    fetch('/php/salvar/S_favorito.php', {
         method: 'POST',
         headers: {
             'Content-Type': 'application/x-www-form-urlencoded',

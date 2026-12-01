@@ -147,7 +147,7 @@ span img{
 }
 #btn-carregar-mais-fav {
     background-color: rgb(223, 25, 25);
-    color: white;
+    color: rgb(209, 190, 190);
     border: none;
     font-family: Barlow-Bold;
     font-size: 1.2rem;
@@ -156,6 +156,9 @@ span img{
     height: 5vh;
     cursor: pointer;
     margin-top: 2vh;
+    min-height: fit-content;
+    min-width: fit-content;
+    padding: 0.5vw;
 }
 
 #btn-carregar-mais-fav {
@@ -172,6 +175,9 @@ span img{
     margin-bottom: 2vh;
     margin-left: 42vw;
     flex-wrap: nowrap;
+    min-height: fit-content;
+    min-width: fit-content;
+    padding: 0.5vw;
 }
 #infoCarro {
     display: flex;
@@ -309,6 +315,11 @@ span img{
         overflow: visible;
         overflow-wrap: anywhere;
         text-overflow: clip;
+    }
+    
+     #btn-carregar-mais-fav {
+        margin-left: 0vw;
+
     }
 
 }

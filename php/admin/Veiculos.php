@@ -73,7 +73,7 @@ if(isset($_SESSION['sucesso_cadastro'])){
                         <td>".htmlspecialchars($row['marca_car'], ENT_QUOTES, 'UTF-8')."</td>
                         <td>".htmlspecialchars($row['modelo_car'], ENT_QUOTES, 'UTF-8')."</td>
                         <td>".htmlspecialchars($row['ano_car'])."</td>
-                        <td>".htmlspecialchars($row['quilometragem_car'])." km</td>
+                        <td>".htmlspecialchars(number_format((int) $row['quilometragem_car'], 0, ',', '.'), ENT_QUOTES, 'UTF-8')." km</td>
                         <td>".htmlspecialchars($row['combustivel_car'], ENT_QUOTES, 'UTF-8')."</td>
                         <td>R$".number_format(htmlspecialchars($row['preco_car']), 2, ',', '.')."</td>
                         <td>".htmlspecialchars($row['data_car'], ENT_QUOTES, 'UTF-8')."</td>

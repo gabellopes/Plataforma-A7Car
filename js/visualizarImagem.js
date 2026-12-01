@@ -8,13 +8,9 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (!inputFotos) return;
 
-    // =========================================================================
-    // MODO MÚLTIPLAS IMAGENS COM CARROSSEL — Cadastro e Edição de Veículos
-    // =========================================================================
     if (previewContainer) {
         let listaArquivos = [];
 
-        // Mostra as setas apenas quando a quantidade de fotos ultrapassa a largura visível
         function atualizarSetas() {
             if (!btnPrev || !btnNext) return;
             const temOverflow = previewContainer.scrollWidth > previewContainer.clientWidth + 2;
@@ -32,7 +28,6 @@ document.addEventListener('DOMContentLoaded', function () {
             window.addEventListener('resize', atualizarSetas);
         }
 
-        // Atualiza a borda azul e o selo "Capa" sempre na primeira imagem da fila
         function atualizarCapa() {
             const itens = previewContainer.querySelectorAll('.preview-item');
 
@@ -58,7 +53,6 @@ document.addEventListener('DOMContentLoaded', function () {
             atualizarSetas();
         }
 
-        // Ativa o botão "×" das imagens que já vieram do banco (tela de edição)
         previewContainer.querySelectorAll('.btn-remover-existente').forEach(btn => {
             btn.addEventListener('click', function () {
                 const item = this.closest('.preview-item');
@@ -76,8 +70,6 @@ document.addEventListener('DOMContentLoaded', function () {
                 atualizarCapa();
             });
         });
-
-        // Aplica capa e checa setas ao abrir a página
         atualizarCapa();
 
         inputFotos.addEventListener('change', function () {
@@ -144,16 +136,13 @@ document.addEventListener('DOMContentLoaded', function () {
             });
 
             atualizarCapa();
-            // Rola automaticamente para o final para mostrar a última foto adicionada
             previewContainer.scrollTo({ left: previewContainer.scrollWidth, behavior: 'smooth' });
         }
 
         return;
     }
 
-    // =========================================================================
-    // MODO IMAGEM ÚNICA (Fallback para telas como Colaboradores)
-    // =========================================================================
+
     if (previewUnico) {
         inputFotos.addEventListener('change', function () {
             const arquivo = this.files[0];

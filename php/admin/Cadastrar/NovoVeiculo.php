@@ -37,11 +37,11 @@ require_once "../../auth/authadm.php";
                     <div><label for="Modelo">Modelo</label><input type="text" name="Modelo" id="Modelo" maxlength="255" required></div>
                     <div><label for="Ano">Ano</label><input type="number" name="Ano" id="Ano" maxlength="4" required></div>
                     <div id="Mensagem_ano"></div>
-                    <div><label for="Preco">Preço</label><input type="number" name="Preco" id="Preco" maxlength="255" required></div>
+                    <div><label for="Preco">Preço</label><input type="text" name="Preco" id="Preco" maxlength="20" required></div>
                     <div><label for="Cor">Cor</label><input type="text" name="Cor" id="Cor" maxlength="20" required></div>
                 </div>
                 <div>
-                    <div><label for="Quilometragem">Quilometragem</label><input type="number" name="Quilometragem" id="Quilometragem" maxlength="20" required></div>
+                    <div><label for="Quilometragem">Quilometragem</label><input type="text" name="Quilometragem" id="Quilometragem" maxlength="15" inputmode="numeric" ></div>
                     <div>
                         <label for="Combustivel">Combustível</label>
                         <select name="Combustivel" id="Combustivel" required>

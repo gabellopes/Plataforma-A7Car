@@ -61,7 +61,7 @@ try {
                         <span class='titulo-veiculo'>".htmlspecialchars($row['marca_car'], ENT_QUOTES, 'UTF-8')." ".htmlspecialchars($row['modelo_car'], ENT_QUOTES, 'UTF-8')."</span>
                         <div class='detalhes-veiculo'>
                             <span><img src='../../img/catalogo/calendario.png' alt=''>".htmlspecialchars($row['ano_car'])."</span>
-                            <span><img src='../../img/catalogo/velocimetro.png' alt=''>".htmlspecialchars($row['quilometragem_car'])."</span>
+                            <span><img src='../../img/catalogo/velocimetro.png' alt=''>".htmlspecialchars(number_format((int) $row['quilometragem_car'], 0, ',', '.'), ENT_QUOTES, 'UTF-8'). " km"."</span>
                             <span><img src='../../img/catalogo/gasolina.png' alt=''>".htmlspecialchars($row['combustivel_car'], ENT_QUOTES, 'UTF-8')."</span>
                         </div>
                         <div class='preco-veiculo'>

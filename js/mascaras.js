@@ -73,23 +73,50 @@ if (Cpf) {
 
 }
 if (Preco) {
-
   Preco.addEventListener('input', (e) => {
-    let valor = e.target.value.replace(/\D/g, '');
-    
-    e.target.value = valor;      
-  });
+    let value = e.target.value.replace(/\D/g, '');
 
+    value = value.replace(/^0+/, '');
+
+    if (value.length === 0) {
+      e.target.value = '';
+      return;
+    }
+
+
+    value = value.padStart(3, '0');
+
+ 
+    value = value.replace(/(\d+)(\d{2})$/, '$1,$2');
+    value = value.replace(/(\d)(?=(\d{3})+(?!\d))/g, '$1.');
+
+    e.target.value = 'R$ ' + value;
+  });
 }
 
 if (Quilometragem) {
-
   Quilometragem.addEventListener('input', (e) => {
-    let valor = e.target.value.replace(/\D/g, '');
-    
-    e.target.value = valor;      
-  });
+    let value = e.target.value.replace(/\D/g, '');
 
+
+    value = value.replace(/^0+(?=\d)/, '');
+
+    if (value.length === 0) {
+      e.target.value = '';
+      return;
+    }
+
+
+    value = value.substring(0, 7);
+
+
+    value = value.replace(/(\d)(?=(\d{3})+(?!\d))/g, '$1.');
+
+    e.target.value = value + ' km';
+
+    const posicaoCursor = value.length;
+    e.target.setSelectionRange(posicaoCursor, posicaoCursor);
+  });
 }
 
 

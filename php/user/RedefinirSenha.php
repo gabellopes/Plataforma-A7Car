@@ -35,6 +35,7 @@ $dataAtual =  time();
     <link rel="icon" type="image/svg" href="../../img/favicon/a7seven_sem_fundo.svg">
     <link rel="stylesheet" href="../../css/principal.css">
     <link rel="stylesheet" href="../../css/cadastro.css">
+    <link rel="stylesheet" href="../../css/temporario.css">
     
 </head>
 <body>
@@ -78,10 +79,10 @@ if($result->num_rows > 0){
         <input id="tipoCadastro" type="text" value="redefinirSenha" hidden>
         <input type="text" name="token" value=<?php echo $password_resets['token']?> hidden>
         <label for="senha">Senha</label>
-        <div><input type="password" name="Senha" id="Senha" maxlength="20" required><button type="button" data-target="Senha" id="mostrarSenha">👁</button></div>
+        <div class="campo-senha"><input type="password" name="Senha" id="Senha" maxlength="20" required><button type="button" data-target="Senha" id="mostrarSenha">👁</button></div>
         
         <label for="confirmar-senha">Confirmar Senha</label>
-        <div><input type="password" name="Confirmar_Senha" id="Confirmar-senha" maxlength="20" required><button type="button" data-target="senha" id="mostrarConfirmarSenha">👁</button></div>
+        <div class="campo-senha"><input type="password" name="Confirmar_Senha" id="Confirmar-senha" maxlength="20" required><button type="button" data-target="senha" id="mostrarConfirmarSenha">👁</button></div>
         <div id="Mensagem_senha"></div>
         <div style="color: red;"><?php if (isset($_SESSION['erro_cadastro'])){echo htmlspecialchars($_SESSION['erro_cadastro'], ENT_QUOTES, 'UTF-8');unset($_SESSION['erro_cadastro']);} ?></div>
         <br>

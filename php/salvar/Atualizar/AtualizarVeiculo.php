@@ -30,9 +30,14 @@ $id = (int)($_POST['id'] ?? 0);
 $fotoAtual = trim($_POST['foto_car'] ?? '');
 $Data = date('Y-m-d');
 
+$Preco = str_replace(['R$', ' ', '.'], '', $Preco);
+
+$Preco = str_replace(',', '.', $Preco);
+
+$Preco = (float) $Preco;
 if (
     $id <= 0 || empty($Marca) || empty($Modelo) || empty($Ano) || empty($Preco) ||
-    empty($Cor) || empty($Quilometragem) || empty($Combustivel) || empty($Descricao)
+    empty($Cor) || empty($Combustivel) || empty($Descricao)
 ) {
     $_SESSION['erro_cadastro'] = 'Preencha todos os campos.';
     $_SESSION['erro'] = true;

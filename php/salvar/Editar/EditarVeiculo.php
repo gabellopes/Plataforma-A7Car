@@ -68,7 +68,7 @@ require_once "../../auth/authadm.php";
                         <div id="Mensagem_ano"></div>
                         
                         <label for="Preco">Preço</label>
-                        <input type="text" name="Preco" id="Preco" value="<?php echo htmlspecialchars($carro['preco_car'], ENT_QUOTES, 'UTF-8'); ?>" maxlength="20" required>
+                        <input type="text" name="Preco" id="Preco" value="<?php echo "R$ " . htmlspecialchars(number_format((float) $carro['preco_car'], 2, ',', '.'), ENT_QUOTES, 'UTF-8'); ?>" maxlength="20" inputmode="numeric" required>
                         
                         <label for="Cor">Cor</label>
                         <input type="text" name="Cor" id="Cor" value="<?php echo htmlspecialchars($carro['cor_car'], ENT_QUOTES, 'UTF-8'); ?>" maxlength="20" required>
@@ -76,7 +76,7 @@ require_once "../../auth/authadm.php";
 
                     <div>
                         <label for="Quilometragem">Quilometragem</label>
-                        <input type="text" name="Quilometragem" id="Quilometragem" value="<?php echo htmlspecialchars($carro['quilometragem_car'], ENT_QUOTES, 'UTF-8'); ?>" maxlength="20" required>
+                        <input type="text" name="Quilometragem" id="Quilometragem" value="<?php echo htmlspecialchars(number_format((int) $carro['quilometragem_car'], 0, ',', '.'), ENT_QUOTES, 'UTF-8'). " km"; ?>" maxlength="15" inputmode="numeric">
                         
                         <label for="Combustivel">Combustível</label>
                         <select name="Combustivel" id="Combustivel" required>
